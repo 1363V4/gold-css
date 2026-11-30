@@ -142,6 +142,7 @@
     .gs {
         display: grid;
         > * {
+            align-self: stretch;
             justify-self: stretch;
         }
     }
